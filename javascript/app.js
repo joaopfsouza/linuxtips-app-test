@@ -64,7 +64,7 @@ app.delete('/users/:id', (req, res) => {
   }
   // Remove o usuário do array
   //Simula erro de teste
-  //users.splice(index, 1);
+  users.splice(index, 1);
   return res.status(204).send(); // 204 No Content
 });
 
